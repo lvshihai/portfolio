@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  color: #222;
+  line-height: 1.6;
+}
+
+header, main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.project {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+a {
+  display: inline-block;
+  padding: 8px 16px;
+  color: #fff;
+  background: #007bff;
+  border-radius: 4px;
+  text-decoration: none;
+}
